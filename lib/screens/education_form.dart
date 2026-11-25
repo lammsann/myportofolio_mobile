@@ -34,10 +34,7 @@ class _EducationFormPageState extends State<EducationFormPage> {
         title: const Center(
           child: Text(
             'Tambah Education',
-            style: TextStyle(
-              color: Colors.white,
-              fontWeight: FontWeight.bold,
-            ),
+            style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
           ),
         ),
         backgroundColor: Theme.of(context).colorScheme.primary,
@@ -91,10 +88,12 @@ class _EducationFormPageState extends State<EducationFormPage> {
                   ),
                   initialValue: _degree,
                   items: _degrees
-                      .map((degree) => DropdownMenuItem(
-                            value: degree,
-                            child: Text(degree),
-                          ))
+                      .map(
+                        (degree) => DropdownMenuItem(
+                          value: degree,
+                          child: Text(degree),
+                        ),
+                      )
                       .toList(),
                   onChanged: (String? newValue) {
                     setState(() {
@@ -202,7 +201,8 @@ class _EducationFormPageState extends State<EducationFormPage> {
                 child: TextFormField(
                   maxLines: 4,
                   decoration: InputDecoration(
-                    hintText: "Deskripsi aktivitas, pencapaian, atau fokus studi",
+                    hintText:
+                        "Deskripsi aktivitas, pencapaian, atau fokus studi",
                     labelText: "Deskripsi",
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(5.0),
